@@ -1,0 +1,12 @@
+# Core
+playwright>=1.45.0
+playwright-stealth>=1.0.6
+google-genai>=0.1.0
+python-dotenv>=1.0.1
+loguru>=0.7.2
+
+# Telegram notifications
+python-telegram-bot>=21.3
+
+# Standard library (no install needed):
+# sqlite3, asyncio, argparse, json, re, pathlib, random

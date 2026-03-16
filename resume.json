@@ -1,0 +1,157 @@
+{
+  "personal": {
+    "name": "Gurusabarivasan M",
+    "email": "gurugsv777@gmail.com",
+    "phone": "+91-74488-65095",
+    "location": "Karaikal, Puducherry, India",
+    "linkedin_url": "https://linkedin.com/in/gurugsv",
+    "portfolio_url": "https://gurugsv.in"
+  },
+  "resume_pdf_path": "./public/gsvresume.pdf",
+  "summary": "Full Stack Developer specializing in AI/ML-powered web applications with proven track record of delivering high-impact platforms. Finalist in IIT BHU healthcare hackathon with real-world systems handling 10,000+ monthly users. Expertise in performance optimization, achieving up to 60% faster load times and 35% traffic growth through SEO enhancement.",
+  "experience": [
+    {
+      "company": "LykaConnect Real Estate Platform",
+      "role": "Full Stack Developer",
+      "start_date": "2024-07",
+      "end_date": "2025-12",
+      "bullets": [
+        "Developed MERN application supporting 5,000+ monthly users with AI-driven ROI calculators and mortgage estimators",
+        "Automated Bayut data ingestion (500+ listings/day) via Python scrapers with real-time price-drop alerts"
+      ]
+    },
+    {
+      "company": "MindEase: AI Mental Health Assistant",
+      "role": "AI Developer",
+      "start_date": "2024-02",
+      "end_date": "2024-06",
+      "bullets": [
+        "Engineered NLP chatbot handling 2,000+ daily interactions for mood journaling and therapeutic coping exercises",
+        "Reduced user drop-off by 25% through A/B-tested UI enhancements with GDPR-compliant data architecture"
+      ]
+    },
+    {
+      "company": "Lord Venkateshwara Matric School",
+      "role": "Web Developer",
+      "start_date": "2024-09",
+      "end_date": "2025-01",
+      "bullets": [
+        "Built React/TypeScript admission portal processing 1,200+ applications annually with modular form workflows"
+      ]
+    },
+    {
+      "company": "Freelance",
+      "role": "Web Developer & Designer",
+      "start_date": "2022-01",
+      "end_date": "2024-03",
+      "bullets": [
+        "Delivered 20+ custom websites for NGOs and SMEs, boosting client conversion rates by 20-50% through SEO optimization and analytics-driven design improvements"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Indian Institute of Technology Jodhpur",
+      "degree": "B.E.",
+      "field": "AI & Data Science",
+      "year": 2027
+    }
+  ],
+  "skills": [
+    "HTML5",
+    "CSS3",
+    "JavaScript",
+    "TypeScript",
+    "React",
+    "Node.js",
+    "Express.js",
+    "Python",
+    "SQL",
+    "MongoDB",
+    "Supabase",
+    "RESTful APIs",
+    "Scikit-learn",
+    "Pandas",
+    "NLP",
+    "Web Scraping",
+    "Streamlit",
+    "Git",
+    "Docker",
+    "AWS (EC2, S3)",
+    "CI/CD",
+    "Responsive Design"
+  ],
+  "certifications": [
+    "CS50 Certification (Harvard University)",
+    "Full Stack Software Developer (IBM)",
+    "Data Science Professional (IBM)",
+    "UX Design Professional (Google)",
+    "Advanced React (Meta)"
+  ],
+  "hackathons": [
+    {
+      "name": "IIT BHU Varanasi Healthcare Hackathon – ADR-Predict",
+      "result": "Finalist",
+      "date": "2025-01 to 2025-03",
+      "description": "Led ML model design to predict Adverse Drug Reactions, achieving 87% accuracy with ensemble classification in Scikit-learn and deployed real-time risk scoring dashboard via Streamlit."
+    }
+  ],
+  "job_preferences": {
+    "titles": [
+      "Software Engineer Intern",
+      "Software Developer Intern",
+      "Frontend Developer Intern",
+      "Full Stack Developer Intern",
+      "Web Developer Intern",
+      "React Developer Intern",
+      "Python Developer Intern",
+      "MERN Stack Intern",
+      "JavaScript Developer Intern"
+    ],
+    "locations": [
+      "Bangalore",
+      "Chennai",
+      "Hyderabad",
+      "Mumbai",
+      "Pune",
+      "Delhi NCR",
+      "Remote"
+    ],
+    "remote_ok": true,
+    "min_salary": null,
+    "blacklist_companies": [],
+    "max_experience_years": 1,
+    "blacklist_keywords": [
+      "unpaid internship",
+      "commission only",
+      "staff engineer",
+      "director",
+      "VP",
+      "architect"
+    ],
+    "whitelist_keywords": [
+      "intern",
+      "internship",
+      "react",
+      "javascript",
+      "typescript",
+      "python",
+      "node.js",
+      "full stack",
+      "frontend",
+      "AI",
+      "machine learning",
+      "web developer"
+    ],
+    "min_ai_match_score": 75
+  },
+  "screening_answers": {
+    "years_of_experience": "0",
+    "current_ctc": "Fresher",
+    "expected_ctc": "Negotiable",
+    "notice_period": "Immediate",
+    "willing_to_relocate": true,
+    "work_authorization": "Yes, authorized to work",
+    "sponsorship_required": false
+  }
+}
